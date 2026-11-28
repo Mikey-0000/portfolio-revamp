@@ -39,7 +39,7 @@ STATE_FILE = ROOT / "tools" / "screenshot-state.json"
 OWNER = "Mikey-0000"
 PAGES = "https://mikey-0000.github.io"
 VIEWPORT = {"width": 1280, "height": 800}
-OUT_SIZE = (800, 500)
+OUT_SIZE = (1920, 1200)  # captured at 2x (2560x1600), saved sharp for Retina screens
 MIN_AGE_MINUTES = 8
 
 HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent = 'canvas{display:none!important}'; document.head.appendChild(s); })()"
@@ -54,7 +54,7 @@ HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent
 #   ("click", x, y)     click at viewport coordinates
 #   ("type", text)      type text with the keyboard
 #   ("waitfor", css)    wait until an element exists
-#   ("shot", n)         save images/<prefix>-<n>.jpg
+#   ("shot", n)         save images/<prefix>-<n>.webp
 # Shot numbers set the order in the portfolio gallery (1 = first).
 # ------------------------------------------------------------------
 
@@ -262,11 +262,11 @@ def capture(page, project_id, cfg, staging):
             tmp = staging / f"{prefix}-{n}.png"
             page.screenshot(path=str(tmp))
             Image.open(tmp).convert("RGB").resize(OUT_SIZE, Image.LANCZOS).save(
-                staging / f"{prefix}-{n}.jpg", "JPEG", quality=85, optimize=True
+                staging / f"{prefix}-{n}.webp", "WEBP", quality=84, method=6
             )
             tmp.unlink()
-            shots[n] = f"images/{prefix}-{n}.jpg"
-            print(f"  captured {prefix}-{n}.jpg")
+            shots[n] = f"images/{prefix}-{n}.webp"
+            print(f"  captured {prefix}-{n}.webp")
     return [shots[n] for n in sorted(shots)]
 
 
@@ -281,7 +281,7 @@ def update_script_js(project_id, prefix, images, version):
 
     # Remove leftover images from a longer old set (e.g. persona-7.jpg)
     keep = {Path(i).name for i in images}
-    for old in IMAGES.glob(f"{prefix}-*.jpg"):
+    for old in [*IMAGES.glob(f"{prefix}-*.jpg"), *IMAGES.glob(f"{prefix}-*.webp")]:
         if old.name not in keep:
             old.unlink()
             print(f"  removed {old.name}")
@@ -343,7 +343,7 @@ def main(argv):
         for pid, sha in todo.items():
             cfg = PROJECTS[pid]
             print(f"{pid}: capturing ({sha[:7]})")
-            context = browser.new_context(viewport=VIEWPORT, device_scale_factor=1)
+            context = browser.new_context(viewport=VIEWPORT, device_scale_factor=2)
             page = context.new_page()
             staging = Path(tempfile.mkdtemp(prefix=f"shots-{pid}-"))
             try:
@@ -356,7 +356,7 @@ def main(argv):
                 continue
             context.close()
             # Every shot worked, so swap the new set in
-            for f in staging.glob("*.jpg"):
+            for f in staging.glob("*.webp"):
                 shutil.move(str(f), IMAGES / f.name)
             shutil.rmtree(staging, ignore_errors=True)
             update_script_js(pid, cfg["prefix"], images, sha[:7])

@@ -67,12 +67,12 @@ const projects = [
     live: `${PAGES}/Pokedex/`,
     source: `${GITHUB}/Pokedex`,
     images: [
-      "images/pokedex-1.jpg?v=fb3938f",
-      "images/pokedex-2.jpg?v=fb3938f",
-      "images/pokedex-3.jpg?v=fb3938f",
-      "images/pokedex-4.jpg?v=fb3938f",
-      "images/pokedex-5.jpg?v=fb3938f",
-      "images/pokedex-6.jpg?v=fb3938f"
+      "images/pokedex-1.webp?v=fb3938f",
+      "images/pokedex-2.webp?v=fb3938f",
+      "images/pokedex-3.webp?v=fb3938f",
+      "images/pokedex-4.webp?v=fb3938f",
+      "images/pokedex-5.webp?v=fb3938f",
+      "images/pokedex-6.webp?v=fb3938f"
     ]
   },
 
@@ -94,14 +94,14 @@ const projects = [
     live: `${PAGES}/source-code/`,
     source: `${GITHUB}/source-code`,
     images: [
-      "images/source-1.jpg?v=63dfd2d",
-      "images/source-2.jpg?v=63dfd2d",
-      "images/source-3.jpg?v=63dfd2d",
-      "images/source-4.jpg?v=63dfd2d",
-      "images/source-5.jpg?v=63dfd2d",
-      "images/source-6.jpg?v=63dfd2d",
-      "images/source-7.jpg?v=63dfd2d",
-      "images/source-8.jpg?v=63dfd2d"
+      "images/source-1.webp?v=63dfd2d",
+      "images/source-2.webp?v=63dfd2d",
+      "images/source-3.webp?v=63dfd2d",
+      "images/source-4.webp?v=63dfd2d",
+      "images/source-5.webp?v=63dfd2d",
+      "images/source-6.webp?v=63dfd2d",
+      "images/source-7.webp?v=63dfd2d",
+      "images/source-8.webp?v=63dfd2d"
     ]
   },
 
@@ -123,10 +123,10 @@ const projects = [
     live: `${PAGES}/ashen-hollow/`,
     source: `${GITHUB}/ashen-hollow`,
     images: [
-      "images/ashen-1.jpg?v=92f65c5",
-      "images/ashen-2.jpg?v=92f65c5",
-      "images/ashen-3.jpg?v=92f65c5",
-      "images/ashen-4.jpg?v=92f65c5"
+      "images/ashen-1.webp?v=92f65c5",
+      "images/ashen-2.webp?v=92f65c5",
+      "images/ashen-3.webp?v=92f65c5",
+      "images/ashen-4.webp?v=92f65c5"
     ]
   },
 
@@ -153,10 +153,10 @@ const projects = [
     live: `${PAGES}/Gaming-Map-Revamp/`,
     source: `${GITHUB}/Gaming-Map-Revamp`,
     images: [
-      "images/gaming-1.jpg?v=a5693c8",
-      "images/gaming-2.jpg?v=a5693c8",
-      "images/gaming-3.jpg?v=a5693c8",
-      "images/gaming-4.jpg?v=a5693c8"
+      "images/gaming-1.webp?v=a5693c8",
+      "images/gaming-2.webp?v=a5693c8",
+      "images/gaming-3.webp?v=a5693c8",
+      "images/gaming-4.webp?v=a5693c8"
     ]
   },
 
@@ -181,12 +181,12 @@ const projects = [
     live: `${PAGES}/Persona/`,
     source: `${GITHUB}/Persona`,
     images: [
-      "images/persona-1.jpg?v=006a347",
-      "images/persona-2.jpg?v=006a347",
-      "images/persona-3.jpg?v=006a347",
-      "images/persona-4.jpg?v=006a347",
-      "images/persona-5.jpg?v=006a347",
-      "images/persona-6.jpg?v=006a347"
+      "images/persona-1.webp?v=006a347",
+      "images/persona-2.webp?v=006a347",
+      "images/persona-3.webp?v=006a347",
+      "images/persona-4.webp?v=006a347",
+      "images/persona-5.webp?v=006a347",
+      "images/persona-6.webp?v=006a347"
     ]
   },
 
@@ -211,9 +211,9 @@ const projects = [
     live: `${PAGES}/Zelda/`,
     source: `${GITHUB}/Zelda`,
     images: [
-      "images/zelda-1.jpg?v=64c3ab3",
-      "images/zelda-2.jpg?v=64c3ab3",
-      "images/zelda-3.jpg?v=64c3ab3"
+      "images/zelda-1.webp?v=64c3ab3",
+      "images/zelda-2.webp?v=64c3ab3",
+      "images/zelda-3.webp?v=64c3ab3"
     ]
   },
 
@@ -239,10 +239,10 @@ const projects = [
     live: `${PAGES}/Newjeans/`,
     source: `${GITHUB}/Newjeans`,
     images: [
-      "images/newjeans-1.jpg?v=28b0a77",
-      "images/newjeans-2.jpg?v=28b0a77",
-      "images/newjeans-3.jpg?v=28b0a77",
-      "images/newjeans-4.jpg?v=28b0a77"
+      "images/newjeans-1.webp?v=28b0a77",
+      "images/newjeans-2.webp?v=28b0a77",
+      "images/newjeans-3.webp?v=28b0a77",
+      "images/newjeans-4.webp?v=28b0a77"
     ]
   },
 
@@ -267,9 +267,9 @@ const projects = [
     live: `${PAGES}/UK-Heritage-Trails-2026/`,
     source: `${GITHUB}/UK-Heritage-Trails-2026`,
     images: [
-      "images/heritage-1.jpg?v=8d8415b",
-      "images/heritage-2.jpg?v=8d8415b",
-      "images/heritage-3.jpg?v=8d8415b"
+      "images/heritage-1.webp?v=8d8415b",
+      "images/heritage-2.webp?v=8d8415b",
+      "images/heritage-3.webp?v=8d8415b"
     ]
   },
 
@@ -296,14 +296,14 @@ const projects = [
     live: `${PAGES}/hollow-spire/`,
     source: `${GITHUB}/hollow-spire`,
     images: [
-      "images/hollow-1.jpg?v=758e3f9",
-      "images/hollow-2.jpg?v=758e3f9",
-      "images/hollow-3.jpg?v=758e3f9",
-      "images/hollow-4.jpg?v=758e3f9",
-      "images/hollow-5.jpg?v=758e3f9",
-      "images/hollow-6.jpg?v=758e3f9",
-      "images/hollow-7.jpg?v=758e3f9",
-      "images/hollow-8.jpg?v=758e3f9"
+      "images/hollow-1.webp?v=758e3f9",
+      "images/hollow-2.webp?v=758e3f9",
+      "images/hollow-3.webp?v=758e3f9",
+      "images/hollow-4.webp?v=758e3f9",
+      "images/hollow-5.webp?v=758e3f9",
+      "images/hollow-6.webp?v=758e3f9",
+      "images/hollow-7.webp?v=758e3f9",
+      "images/hollow-8.webp?v=758e3f9"
     ]
   }
 ];
