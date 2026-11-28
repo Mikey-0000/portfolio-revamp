@@ -16,6 +16,35 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "code-quest",
+    title: "Code Quest",
+    filters: ["web", "game", "current"],
+    period: "2026 — Personal project, made to help with my studies",
+    subtitle: "Daily JavaScript coding challenges with a fantasy-adventure theme",
+    description:
+      "I made Code Quest to help with my Computer Science studies: one JavaScript puzzle a day, so practising became a habit. You log in, solve the day's quest in an in-browser editor, run the examples, then submit against hidden tests. Wrong submissions cost hearts, solving earns rupees and XP, and a streak torch tracks the days in a row. A Quest Log keeps every solution, and there are study tools around it: a world map of practice realms, a Bug Hunt for spotting broken lines, a Spellbook for experimenting, a Mistake Journal and a handbook. Code Quest blocks being shown inside other sites to keep logins safe, so it opens in a new tab.",
+    summary: {
+      what: "A daily JavaScript challenge site that turns study practice into a dungeon adventure.",
+      how: "Node.js and Express with server-rendered pages and sessions, a sandboxed code runner with hidden tests, and SQLite, running on Cloudflare Workers with a D1 database.",
+      why: "To help with my own studies by making daily coding practice something I'd actually come back to.",
+      part: "I came up with Code Quest for my own studying and designed its quests, rewards and study tools, then implemented it with Claude as my coding assistant."
+    },
+    tech: ["Node.js", "Express", "SQLite / D1", "Cloudflare Workers"],
+    live: "https://code-quest.michaeldedeji.workers.dev",
+    embed: false,
+    source: `${GITHUB}/code-quest`,
+    images: [
+      "images/codequest-1.jpg?v=1",
+      "images/codequest-2.jpg?v=1",
+      "images/codequest-3.jpg?v=1",
+      "images/codequest-4.jpg?v=1",
+      "images/codequest-5.jpg?v=1",
+      "images/codequest-6.jpg?v=1",
+      "images/codequest-7.jpg?v=1"
+    ]
+  },
+
+  {
     id: "pokedex",
     title: "Pokémon Archive",
     filters: ["web", "game", "current"],
@@ -326,6 +355,10 @@ function makeLink(href, text, className) {
   return a;
 }
 
+/* Sites that refuse to be shown inside another page (embed: false)
+   still get a live link, just no embedded preview or demo. */
+const canEmbed = project => Boolean(project.live) && project.embed !== false;
+
 /* ==========================================
    LIVE CARD PREVIEWS
    A scaled-down, non-interactive copy of each live site.
@@ -435,7 +468,7 @@ function createProjectCard(project) {
   button.className = "project-button";
   button.setAttribute(
     "aria-label",
-    project.live
+    canEmbed(project)
       ? `Open ${project.title} live demo`
       : `View ${project.title} project details`
   );
@@ -459,7 +492,7 @@ function createProjectCard(project) {
     imageBox.appendChild(createPlaceholder(project.title));
   }
 
-  if (project.live) createPreview(project, imageBox);
+  if (canEmbed(project)) createPreview(project, imageBox);
 
   /* PROJECT INFORMATION */
 
@@ -473,7 +506,7 @@ function createProjectCard(project) {
   fileName.textContent = `${project.id}.project`;
 
   const arrow = document.createElement("span");
-  arrow.textContent = project.live ? "▶" : "↗";
+  arrow.textContent = canEmbed(project) ? "▶" : "↗";
 
   meta.append(fileName, arrow);
 
@@ -697,13 +730,13 @@ function openProject(project, originEl) {
 
   setLink(liveLink, project.live);
   setLink(sourceLink, project.source);
-  if (fullscreenButton) fullscreenButton.hidden = !project.live;
+  if (fullscreenButton) fullscreenButton.hidden = !canEmbed(project);
 
   /* LIVE DEMO */
 
   if (liveWrap && dialogFrame) {
     liveWrap.classList.remove("is-loaded");
-    if (project.live) {
+    if (canEmbed(project)) {
       dialogFrame.title = `${project.title} live demo`;
       dialogFrame.src = project.live;
     } else {
@@ -728,9 +761,9 @@ function openProject(project, originEl) {
   /* VIEW TOGGLE: only show it when there is a choice */
 
   if (viewToggle) {
-    viewToggle.hidden = !(project.live && project.images.length);
+    viewToggle.hidden = !(canEmbed(project) && project.images.length);
   }
-  showView(project.live ? "live" : "screens");
+  showView(canEmbed(project) ? "live" : "screens");
 
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
