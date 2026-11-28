@@ -34,13 +34,12 @@ const projects = [
     embed: false,
     source: `${GITHUB}/code-quest`,
     images: [
-      "images/codequest-1.jpg?v=1",
-      "images/codequest-2.jpg?v=1",
-      "images/codequest-3.jpg?v=1",
-      "images/codequest-4.jpg?v=1",
-      "images/codequest-5.jpg?v=1",
-      "images/codequest-6.jpg?v=1",
-      "images/codequest-7.jpg?v=1"
+      "images/codequest-1.webp?v=2",
+      "images/codequest-2.webp?v=2",
+      "images/codequest-3.webp?v=2",
+      "images/codequest-4.webp?v=2",
+      "images/codequest-5.webp?v=2",
+      "images/codequest-6.webp?v=2"
     ]
   },
 
