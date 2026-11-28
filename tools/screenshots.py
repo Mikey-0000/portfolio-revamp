@@ -59,6 +59,22 @@ HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent
 # ------------------------------------------------------------------
 
 PROJECTS = {
+    "pokedex": {
+        "repo": "Pokedex",
+        "prefix": "pokedex",
+        "base": f"{PAGES}/Pokedex/",
+        # One long page: the menu scrolls to each section. Profiles open
+        # through the site's own Dex.openProfile(id).
+        "steps": [
+            ("go", ""), ("wait", 5000), ("shot", 1),
+            ("js", "document.getElementById('pokedex').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('pokedex').scrollIntoView()"), ("wait", 800), ("shot", 2),
+            ("js", "Dex.openProfile(25)"), ("wait", 3000), ("shot", 3),
+            ("key", "Escape"), ("wait", 800),
+            ("js", "document.getElementById('battle').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('battle').scrollIntoView()"), ("wait", 800), ("shot", 4),
+            ("js", "document.getElementById('quiz').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('quiz').scrollIntoView()"), ("wait", 800), ("shot", 5),
+            ("js", "document.getElementById('types').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('types').scrollIntoView()"), ("wait", 800), ("shot", 6),
+        ],
+    },
     "source-code": {
         "repo": "source-code",
         "prefix": "source",

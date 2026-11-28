@@ -16,6 +16,38 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "pokedex",
+    title: "Pokémon Archive",
+    filters: ["web", "game", "current"],
+    period: "2026 — Personal project, revamped from my original fan site",
+    subtitle: "Retro, Japanese-inspired Kanto Pokédex",
+    description:
+      "A retro Pokédex for the original 151 Pokémon with a glowing lens header, holographic cards and day/night themes. Each profile has its Pokédex entry, animated stats, evolution chain, shiny toggle and cry. Around it are games and tools: a level-50 battle simulator and Battle Tower, a catch game, a silhouette and cry quiz with a Wordle-style daily, a party builder with type coverage, a type chart, moves, items and a stat calculator, a Kanto map, shared leaderboards, and Gens I to IX through PokéAPI. It installs as an app and works offline.",
+    summary: {
+      what: "A Pokédex for the original 151 Pokémon with battles, quizzes, a catch game and team tools.",
+      how: "Plain HTML, CSS and JavaScript with PokéAPI data, an installable offline app (PWA), and a Cloudflare Worker for the shared leaderboards.",
+      why: "To turn my first Pokémon fan site into a full, app-like experience.",
+      part: "I built the original Pokémon fan site myself (linked below), then designed the Pokédex revamp and implemented it with Claude as my coding assistant."
+    },
+    note: {
+      text: "Unofficial fan project. Pokémon and its names, characters and artwork belong to their respective owners, and this site isn't affiliated with or endorsed by them. This revamp grew out of my original Pokémon fan site.",
+      link: `${PAGES}/Pokemon-Fansite/`,
+      linkText: "Visit the original site ↗"
+    },
+    tech: ["JavaScript", "PWA", "PokéAPI", "Cloudflare Workers"],
+    live: `${PAGES}/Pokedex/`,
+    source: `${GITHUB}/Pokedex`,
+    images: [
+      "images/pokedex-1.jpg?v=fb3938f",
+      "images/pokedex-2.jpg?v=fb3938f",
+      "images/pokedex-3.jpg?v=fb3938f",
+      "images/pokedex-4.jpg?v=fb3938f",
+      "images/pokedex-5.jpg?v=fb3938f",
+      "images/pokedex-6.jpg?v=fb3938f"
+    ]
+  },
+
+  {
     id: "source-code",
     title: "SOURCE CODE",
     filters: ["game", "current"],
