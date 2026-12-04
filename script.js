@@ -265,7 +265,7 @@ const projects = [
       part: "I built the original site myself during my Foundation Year (linked below), and most of its code history is my own. I added later features with Claude as my coding assistant."
     },
     note: {
-      text: "Unofficial fan project. NewJeans and their music and photos belong to their respective owners, and this site isn't affiliated with or endorsed by them. The version shown here has since been redesigned; my original from the Foundation Year is still online, unchanged.",
+      text: "Unofficial fan project. NewJeans and their music and photos belong to their respective owners, and this site isn't affiliated with or endorsed by them. The version shown here has since been redesigned; my original from the Foundation Year is still online, with just its cursor and music links fixed.",
       link: `${PAGES}/NewJeans-Original/`,
       linkText: "Visit the original site ↗"
     },
