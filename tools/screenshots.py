@@ -59,6 +59,35 @@ HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent
 # ------------------------------------------------------------------
 
 PROJECTS = {
+    "aero-os": {
+        "repo": "fruitiger-aero-v2",
+        "prefix": "aero",
+        "base": "https://aero-os.michaeldedeji.workers.dev/",
+        # Login and app hooks as used by the site's own tests (#login-button, aeroApps.open)
+        "steps": [
+            # Turn off automatic performance mode first (as the site's own tests do),
+            # so its "Smoothness" notice doesn't pop up over the screenshots
+            ("go", "?tod=13"), ("wait", 1500),
+            ("js", "localStorage.setItem('aeroSystemSettingsV1', JSON.stringify({perfMode: 'off', autoGov: false}))"),
+            ("go", "?tod=13"), ("wait", 3000), ("key", "Escape"), ("waitfor", "#login-button"), ("wait", 2500), ("shot", 7),
+            ("js", "document.getElementById('login-button').click()"), ("wait", 5000), ("shot", 1),
+            ("js", "document.getElementById('start-button').click()"), ("wait", 1500), ("shot", 3),
+            # Escape doesn't close the Start menu; clicking the orb again does
+            ("js", "(() => { const m = document.getElementById('start-menu'); if (m && getComputedStyle(m).display !== 'none') document.getElementById('start-button').click(); })()"),
+            ("wait", 1200),
+            ("js", "aeroApps.open('explorer')"), ("wait", 1500),
+            ("js", "aeroApps.open('media-player')"), ("wait", 1500),
+            ("js", "aeroApps.open('notepad')"), ("wait", 2500), ("shot", 2),
+            ("key", "Control+Alt+Tab"), ("wait", 1500), ("shot", 5),
+            ("key", "Escape"), ("wait", 800),
+            ("js", "['explorer','media-player','notepad'].forEach(a => aeroApps.close(a))"), ("wait", 1200),
+            ("js", "aeroApps.open('aero-net')"), ("wait", 4000), ("shot", 4),
+            # Returning visitors skip the login screen, so only click it if it is showing
+            ("go", "?tod=19"), ("wait", 3000), ("key", "Escape"), ("wait", 3000),
+            ("js", "(() => { const b = document.getElementById('login-button'); if (b && b.offsetParent) b.click(); })()"),
+            ("wait", 5000), ("shot", 6),
+        ],
+    },
     "pokedex": {
         "repo": "Pokedex",
         "prefix": "pokedex",

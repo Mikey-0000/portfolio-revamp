@@ -16,6 +16,39 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "aero-os",
+    title: "AERO OS",
+    filters: ["web", "game", "current"],
+    period: "2026 — Personal project, revamped from my original Frutiger Aero site",
+    subtitle: "A Frutiger Aero desktop that runs in your browser",
+    description:
+      "A nostalgic desktop environment in the style of Windows Vista and 7: glass windows, a glossy taskbar and Start orb, gadgets and a 3D window switcher. It comes with dozens of apps, including a file explorer, media player, notepad, paint, mail, chess and other games, and Aero Net, a mini web with its own sites and music. The wallpaper follows the time of day, from bright skies to sunset, and you can pop the soap bubbles floating over it. Click the login button to start.",
+    summary: {
+      what: "A browser-based Frutiger Aero desktop with windows, a Start menu, dozens of apps and a mini web.",
+      how: "Plain HTML, CSS and JavaScript with no build step: glass effects, a canvas bubble layer, lazily loaded app windows, and offline support.",
+      why: "To recreate the look and feel of 2005–2012 computing that I grew up with, as a fully working desktop.",
+      part: "I built the original Frutiger Aero site myself (linked below), then designed the v2 revamp and implemented it with Claude as my coding assistant."
+    },
+    note: {
+      text: "This is v2, which grew out of my original Frutiger Aero site. The look is inspired by the Frutiger Aero era of design; it isn't affiliated with Microsoft or any other company.",
+      link: `${PAGES}/frutiger-aero/`,
+      linkText: "Visit the original site ↗"
+    },
+    tech: ["JavaScript", "CSS Glass Effects", "Canvas", "PWA"],
+    live: "https://aero-os.michaeldedeji.workers.dev/",
+    source: `${GITHUB}/fruitiger-aero-v2`,
+    images: [
+      "images/aero-1.webp?v=46f6692",
+      "images/aero-2.webp?v=46f6692",
+      "images/aero-3.webp?v=46f6692",
+      "images/aero-4.webp?v=46f6692",
+      "images/aero-5.webp?v=46f6692",
+      "images/aero-6.webp?v=46f6692",
+      "images/aero-7.webp?v=46f6692"
+    ]
+  },
+
+  {
     id: "code-quest",
     title: "Code Quest",
     filters: ["web", "game", "current"],
