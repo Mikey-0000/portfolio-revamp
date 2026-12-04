@@ -262,10 +262,12 @@ const projects = [
       what: "A chat-style fan site with a rhythm game, a photo booth and song stories.",
       how: "Vanilla JavaScript, with the browser's canvas and audio APIs for the game and photo booth.",
       why: "To experiment with playful UI and interaction beyond static pages.",
-      part: "I built the original site myself during my Foundation Year, and most of its code history is my own. I added later features with Claude as my coding assistant."
+      part: "I built the original site myself during my Foundation Year (linked below), and most of its code history is my own. I added later features with Claude as my coding assistant."
     },
     note: {
-      text: "Unofficial fan project. NewJeans and their music and photos belong to their respective owners, and this site isn't affiliated with or endorsed by them."
+      text: "Unofficial fan project. NewJeans and their music and photos belong to their respective owners, and this site isn't affiliated with or endorsed by them. The version shown here has since been redesigned; my original from the Foundation Year is still online, unchanged.",
+      link: `${PAGES}/NewJeans-Original/`,
+      linkText: "Visit the original site ↗"
     },
     tech: ["HTML", "CSS", "JavaScript"],
     live: `${PAGES}/Newjeans/`,
