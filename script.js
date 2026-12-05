@@ -38,13 +38,13 @@ const projects = [
     live: "https://aero-os.michaeldedeji.workers.dev/",
     source: `${GITHUB}/fruitiger-aero-v2`,
     images: [
-      "images/aero-1.webp?v=46f6692",
-      "images/aero-2.webp?v=46f6692",
-      "images/aero-3.webp?v=46f6692",
-      "images/aero-4.webp?v=46f6692",
-      "images/aero-5.webp?v=46f6692",
-      "images/aero-6.webp?v=46f6692",
-      "images/aero-7.webp?v=46f6692"
+      "images/aero-1.webp?v=f130893",
+      "images/aero-2.webp?v=f130893",
+      "images/aero-3.webp?v=f130893",
+      "images/aero-4.webp?v=f130893",
+      "images/aero-5.webp?v=f130893",
+      "images/aero-6.webp?v=f130893",
+      "images/aero-7.webp?v=f130893"
     ]
   },
 
